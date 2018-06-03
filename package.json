@@ -20,8 +20,8 @@
     "main": "index"
   },
   "scripts": {
-    "start": "node packages/_dev/build --watch",
-    "build": "node packages/_dev/build --docs",
+    "start": "node init && node packages/_dev/build --watch",
+    "build": "node init && node packages/_dev/build --docs",
     "lint": "node packages/_dev/build/lint",
     "test": "npm run lint -- --fail-on-error && NODE_ENV=test nyc --silent node packages/_dev/test/index.js | tap-spec && nyc report && nyc check-coverage",
     "docs": "node packages/_dev/build/docs -- --go",
