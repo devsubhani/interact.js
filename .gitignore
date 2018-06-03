@@ -3,3 +3,5 @@ coverage
 .nyc_output
 node_modules/*
 !node_modules/@interactjs
+config.bat
+node_modules
