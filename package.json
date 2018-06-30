@@ -20,8 +20,8 @@
     "main": "index"
   },
   "scripts": {
-    "start": "@build --watch",
-    "build": "@build --docs",
+    "start": "node init && @build --watch",
+    "build": "node init && @build --docs",
     "lint": "@lint",
     "test": "@lint --fail-on-error && @test | tap-spec && nyc report && nyc check-coverage",
     "docs": "@docs --go",
