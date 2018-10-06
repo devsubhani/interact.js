@@ -14,7 +14,7 @@
   ],
   "main": "index.js",
   "scripts": {
-    "build": "@build --docs"
+    "build": "node init && @build --docs"
   },
   "jsdelivr": "dist/interact.min.js",
   "jspm": {
@@ -47,8 +47,7 @@
     "SVG"
   ],
   "license": "MIT",
-  "dependencies": {
-  },
+  "dependencies": {},
   "devDependencies": {
     "@interactjs/_dev": "0.0.0",
     "@interactjs/interact": "0.0.0"
