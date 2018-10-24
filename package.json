@@ -12,8 +12,8 @@
   },
   "scripts": {
     "bootstrap": "npx lerna bootstrap",
-    "start": "cd packages/interactjs; ../../scripts/build.js --watch",
-    "build": "cd packages/interactjs; ../../scripts/build.js --docs",
+    "start": "node init && cd packages/interactjs; ../../scripts/build.js --watch",
+    "build": "node init && cd packages/interactjs; ../../scripts/build.js --docs",
     "lint": "scripts/lint.js",
     "test": "scripts/lint.js --fail-on-error && scripts/test.sh",
     "docs": "node docs --go",
