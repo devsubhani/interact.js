@@ -1,7 +1,7 @@
 {
   "name": "@interactjs/_dev",
   "private": "true",
-  "version": "1.4.0-alpha.16+sha.5b3c738",
+  "version": "1.4.0-alpha.17+sha.793e5fa",
   "bin": {
     "_dev": "scripts/_dev",
     "@build": "scripts/build.js",
@@ -12,8 +12,8 @@
   },
   "scripts": {
     "bootstrap": "npx lerna bootstrap",
-    "start": "cd packages/interactjs; ../../scripts/build.js --watch",
-    "build": "cd packages/interactjs; ../../scripts/build.js --docs",
+    "start": "node init && cd packages/interactjs; ../../scripts/build.js --watch",
+    "build": "node init && cd packages/interactjs; ../../scripts/build.js --docs",
     "lint": "scripts/lint.js",
     "test": "scripts/lint.js --fail-on-error && scripts/test.sh",
     "docs": "node docs --go",
